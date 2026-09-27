@@ -1,0 +1,1281 @@
+<!DOCTYPE html>
+<html><head>
+	<!-- Apply saved theme ASAP to avoid flash -->
+  <script>
+(() => {
+  const saved = localStorage.getItem('porydex-theme') || 'dark';
+  const root = document.documentElement;
+
+  root.classList.remove('dark-mode', 'theme-azure', 'theme-dex', 'theme-dark', 'theme-light');
+
+  if (saved === 'dark') {
+    root.classList.add('dark-mode');
+  } else if (saved === 'azure') {
+    root.classList.add('dark-mode', 'theme-azure');
+  } else if (saved === 'dex') {
+    root.classList.add('theme-dex');
+  }
+})();
+</script>
+
+	<meta charset="utf-8" />
+	<!--<link rel="icon" type="image/ico" href="images/favicon.ico">-->
+    <link rel="icon" type="image/gif" href="images/tepig.gif"  >
+	<title>Pok&eacute;dex - Pok&eacute;mon Showdown</title>
+
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=IE8" />
+	<link rel="stylesheet" href="https://play.pokemonshowdown.com/style/font-awesome.css" />
+	<link rel="stylesheet" href="theme/panels.css" />
+	<link rel="stylesheet" href="theme/main.css" />
+	<link rel="stylesheet" href="theme/trainer_sheet.css" />
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<link rel="stylesheet" href="https://play.pokemonshowdown.com/style/utilichart.css?b359" />
+	<link rel="stylesheet" href="theme/pokedex.css" />
+
+	<!-- Workarounds for IE bugs to display trees correctly. -->
+	<!--[if lte IE 6]><style> li.tree { height: 1px; } </style><![endif]-->
+	<!--[if IE 7]><style> li.tree { zoom: 1; } </style><![endif]-->
+
+</head><body>
+
+	<div class="pfx-topbar">
+		<div class="header">
+			<ul class="nav">
+				<li><a class="button nav-first" href="https://github.com/lhearachel/porydex"><img src="images/pokemonshowdownbeta.png" alt="Pokémon Showdown! (beta)" />Github</a></li>
+				<li><a class="button" href="https://astral-dex.vercel.app/">Pokédex</a></li>
+				<li><a class="button" href="https://astral-calc.vercel.app/">Calculator</a></li>
+				<li><a class="button" href="https://discord.gg/fZWBmEZeZx">Discord</a></li>
+        		<li><a class="button" href="https://drive.google.com/drive/u/1/folders/1MXTPeDdmYb_ZOQErrn3Pk_zeZthYReQ2?usp=sharing">Google Drive</a></li>
+                <li><a class="button nav-last" href="astral-trainer-sheet.vercel.app">Trainer Sheet</a></li>
+                <div class="theme-picker">
+                <label for="theme-select">Theme</label>
+                <select id="theme-select">
+                  <option value="light">Light</option>
+                  <option value="dark">Dark</option>
+                  <option value="azure">Night (Blue)</option>
+                  <option value="dex">Dex</option>
+                </select>
+              </div>
+
+			</ul>
+			<div style="clear:both"></div>
+		</div>
+	</div>
+    <div class="navbar">
+    <ul>
+        <li><a href="resources.html">Home</a></li>
+        <li>
+          <a href="roxanne-brock_split.html">Roxanne/Brock (20)</a>
+          <div class="split-cap-dropdown">
+            <span>Lady CindyLv. 16</span>
+          </div>
+        </li>
+        <li><a href="brawly_split.html">Brawly (25)</a></li>
+        <li><a href="norman_split.html">Norman (40)</a></li>
+        <li>
+          <a href="elesa_split.html">Elesa/Jasmine (50)</a>
+          <div class="split-cap-dropdown">
+            <span>Team Plasma N &amp; Ghetsis Lv. 46</span>
+          </div>
+        </li>
+        <li>
+          <a href="blaine_split.html">Flannery &amp; Blaine (62)</a>
+          <div class="split-cap-dropdown">
+            <span>Rival Lyra Lv. 55</span>
+            <span>Mt Chimney Maxie Lv. 61</span>
+          </div>
+        </li>
+        <li>
+          <a href="winona_split.html">Winona (76)</a>
+          <div class="split-cap-dropdown">
+            <span>Elite Four Lorelei Lv. 73</span>
+<span>Sinnoh Leader Candice Lv. 74</span>
+            
+            <span>Team Plasma Colress Lv. 75</span>
+          </div>
+        </li>
+        <li>
+          <a href="tate_and_liza_split.html">Tate &amp; Liza (93)</a>
+          <div class="split-cap-dropdown">
+            <span>Tabitha/Shelly Lv. 79</span>
+            <span>Maxie/Archie Lv. 81</span>
+        </li>
+        <li>
+          <a href="crasher_split.html">Crasher Wake &amp; Nessa (96)</a>
+          <div class="split-cap-dropdown is-placeholder">
+            <span>No extra cap listed yet</span>
+          </div>
+        </li>
+        <li>
+          <a href="elite_four_split.html">Elite Four (99)</a>
+          <div class="split-cap-dropdown is-placeholder">
+            <span>No extra cap listed yet</span>
+          </div>
+        </li>
+    </ul>
+</div>
+<div>
+<div class="container">
+<h1 class="location">Mt Pyre</h1>
+<div class="line">
+</div>
+</div>
+<table class="content-table">
+<caption class="caption-content">Hex Maniac Leah</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/grumpig.png" alt="Grumpig"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/umbreon.png" alt="Umbreon"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/gengar-mega.png" alt="Gengar"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/kangaskhan.png" alt="Kangaskhan"></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Grumpig</th>
+  <th>Umbreon</th>
+  <th>Gengar-Mega</th>
+  <th>Kangaskhan</th>
+  <th></th>
+  <th></th>
+</tr>
+<tr> <!-- Level -->
+  <td>93</td>
+  <td>92</td>
+  <td>92</td>
+  <td>92</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Item -->
+  <td>Eject Pack</td>
+  <td>Leftovers</td>
+  <td>Gengarite</td>
+  <td>Silk Scarf</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Own Tempo</td>
+  <td>Synchronize</td>
+  <td>Cursed Body</td>
+  <td>Scrappy</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Timid</td>
+  <td>Bold</td>
+  <td>Modest</td>
+  <td>Adamant</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Fake Out</td>
+  <td>Nasty Plot</td>
+  <td>Destiny Bond</td>
+  <td>Fake Out</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Psycho Boost</td>
+  <td>Dark Pulse</td>
+  <td>Shadow Ball</td>
+  <td>Double-Edge</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Dazzling Gleam</td>
+  <td>Moonblast</td>
+  <td>Sludge Bomb</td>
+  <td>Low Kick</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Earth Power</td>
+  <td>Shadow Ball</td>
+  <td>Encore</td>
+  <td>Sucker Punch</td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<caption class="caption-content">Pokemaniac Mark</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/rhyperior.png" alt="Rhyperior"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/yanmega.png" alt="Yanmega"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/metagross.png" alt="Metagross"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/annihilape.png" alt="Annihilape"></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Rhyperior</th>
+  <th>Yanmega</th>
+  <th>Metagross</th>
+  <th>Annihilape</th>
+  <th></th>
+  <th></th>
+</tr>
+<tr> <!-- Level -->
+  <td>92</td>
+  <td>93</td>
+  <td>92</td>
+  <td>92</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Item -->
+  <td>Weakness Policy</td>
+  <td>Rock Gem</td>
+  <td>Custap Berry</td>
+  <td>Eject Pack</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Solid Rock</td>
+  <td>Speed Boost</td>
+  <td>Clear Body</td>
+  <td>Defiant</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Jolly</td>
+  <td>Modest</td>
+  <td>Careful</td>
+  <td>Jolly</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Rock Polish</td>
+  <td>Giga Drain</td>
+  <td>Explosion</td>
+  <td>Rage Fist</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Stone Edge</td>
+  <td>Ancient Power</td>
+  <td>Psychic Fangs</td>
+  <td>Close Combat</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Tectonic Rage</td>
+  <td>Dragon Pulse</td>
+  <td>Heavy Slam</td>
+  <td>Low Kick</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Fire Punch</td>
+  <td>Bug Buzz</td>
+  <td>Pursuit</td>
+  <td>Acrobatics</td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<caption class="caption-content">Psychic William</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/girafarig.png" alt="Girafarig"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/beheeyem.png" alt="Beheeyem"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/indeedee.png" alt="Indeedee"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/medicham.png" alt="Medicham"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/rabsca.png" alt="Rabsca"></td>
+  <td></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Girafarig</th>
+  <th>Beheeyem</th>
+  <th>Indeedee</th>
+  <th>Medicham</th>
+  <th>Rabsca</th>
+  <th></th>
+</tr>
+<tr> <!-- Level -->
+  <td>91</td>
+  <td>91</td>
+  <td>93</td>
+  <td>92</td>
+  <td>92</td>
+  <td></td>
+</tr>
+<tr> <!-- Item -->
+  <td>Eviolite</td>
+  <td>Colbur Berry</td>
+  <td>Terrain Extender</td>
+  <td>Room Service</td>
+  <td>Focus Sash</td>
+  <td></td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Inner Focus</td>
+  <td>Levitate</td>
+  <td>Psychic Surge</td>
+  <td>Pure Power</td>
+  <td>Synchronize</td>
+  <td></td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Quiet</td>
+  <td>Quiet</td>
+  <td>Quiet</td>
+  <td>Brave</td>
+  <td>Quiet</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Trick Room</td>
+  <td>Thunderbolt</td>
+  <td>Expanding Force</td>
+  <td>Acrobatics</td>
+  <td>Earth Power</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Sing</td>
+  <td>Aura Sphere</td>
+  <td>Tri Attack</td>
+  <td>Axe Kick</td>
+  <td>Power Gem</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Baton Pass</td>
+  <td>Psystrike</td>
+  <td>Mystical Fire</td>
+  <td>Brick Break</td>
+  <td>Bug Buzz</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Calm Mind</td>
+  <td>Mystical Power</td>
+  <td>Encore</td>
+  <td>Zen Headbutt</td>
+  <td>Extrasensory</td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<caption class="caption-content">Pok&eacute;mon Breeder Gabrielle - Perma Shadow Tag until Black Belt Atsushi</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/delcatty.png" alt="Delcatty"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/marowak.png" alt="Marowak"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/swoobat.png" alt="Swoobat"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/arcanine.png" alt="Arcanine"></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Delcatty</th>
+  <th>Marowak</th>
+  <th>Swoobat</th>
+  <th>Arcanine</th>
+  <th></th>
+  <th></th>
+</tr>
+<tr> <!-- Level -->
+  <td>92</td>
+  <td>91</td>
+  <td>92</td>
+  <td>93</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Item -->
+  <td>Chople Berry</td>
+  <td>Thick Club</td>
+  <td>Red Card</td>
+  <td>Fire Gem</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Prankster</td>
+  <td>Rock Head</td>
+  <td>Simple</td>
+  <td>Intimidate</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Bold</td>
+  <td>Adamant</td>
+  <td>Timid</td>
+  <td>Hasty</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Attract</td>
+  <td>Bonemerang</td>
+  <td>Quiver Dance</td>
+  <td>Burn Up</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Thunder Wave</td>
+  <td>Fire Punch</td>
+  <td>Psycho Boost</td>
+  <td>Outrage</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Fake Tears</td>
+  <td>Head Smash</td>
+  <td>Aeroblast</td>
+  <td>Raging Fury</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Screech</td>
+  <td>Low Kick</td>
+  <td>Signal Beam</td>
+  <td>Wild Charge</td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<caption class="caption-content">Psychic Kayla</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/clefable.png" alt="Clefable"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/dewgong.png" alt="Dewgong"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/zoroark-hisui.png" alt="Zoroark-Hisui"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/kingambit.png" alt="Kingambit"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/munkidori.png" alt="Munkidori"></td>
+  <td></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Clefable</th>
+  <th>Dewgong</th>
+  <th>Zoroark-Hisui</th>
+  <th>Kingambit</th>
+  <th>Munkidori</th>
+  <th></th>
+</tr>
+<tr> <!-- Level -->
+  <td>92</td>
+  <td>93</td>
+  <td>92</td>
+  <td>92</td>
+  <td>94</td>
+  <td></td>
+</tr>
+<tr> <!-- Item -->
+  <td>Focus Sash</td>
+  <td>Eject Button</td>
+  <td>Wise Glasses</td>
+  <td>Rocky Helmet</td>
+  <td>Assault Vest</td>
+  <td></td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Cute Charm</td>
+  <td>Technician</td>
+  <td>Illusion</td>
+  <td>Supreme Overlord</td>
+  <td>Toxic Chain</td>
+  <td></td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Timid</td>
+  <td>Jolly</td>
+  <td>Timid</td>
+  <td>Adamant</td>
+  <td>Timid</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Stealth Rock</td>
+  <td>Triple Axel</td>
+  <td>Tri Attack</td>
+  <td>Sucker Punch</td>
+  <td>Fake Out</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Flamethrower</td>
+  <td>Perish Song</td>
+  <td>Bitter Malice</td>
+  <td>Kowtow Cleave</td>
+  <td>Venoshock</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Moonblast</td>
+  <td>Aqua Tail</td>
+  <td>Ice Beam</td>
+  <td>Iron Head</td>
+  <td>Shadow Ball</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Thunder Wave</td>
+  <td>Acrobatics</td>
+  <td>Focus Blast</td>
+  <td>Aerial Ace</td>
+  <td>Psychic</td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<caption class="caption-content">Hex Maniac Tasha</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5-shiny/cursola.png" alt="Shiny Cursola"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/snorlax.png" alt="Snorlax"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5-shiny/braviary-hisui.png" alt="Shiny Braviary-Hisui"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/dusknoir.png" alt="Dusknoir"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/banette-mega.png" alt="Banette-Mega"></td>
+  <td></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Cursola</th>
+  <th>Snorlax</th>
+  <th>Braviary-Hisui</th>
+  <th>Dusknoir</th>
+  <th>Banette-Mega</th>
+  <th></th>
+</tr>
+<tr> <!-- Level -->
+  <td>92</td>
+  <td>92</td>
+  <td>92</td>
+  <td>92</td>
+  <td>93</td>
+  <td></td>
+</tr>
+<tr> <!-- Item -->
+  <td>Focus Sash</td>
+  <td>Salac Berry</td>
+  <td>Life Orb</td>
+  <td>Quick Claw</td>
+  <td>Banettite</td>
+  <td></td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Perish Body</td>
+  <td>Gluttony</td>
+  <td>Sheer Force</td>
+  <td>Pressure</td>
+  <td>Prankster</td>
+  <td></td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Relaxed</td>
+  <td>Jolly</td>
+  <td>Timid</td>
+  <td>Adamant</td>
+  <td>Jolly</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Will-O-Wisp</td>
+  <td>Belly Drum</td>
+  <td>Esper Wing</td>
+  <td>Drain Punch</td>
+  <td>Swords Dance</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Bitter Malice</td>
+  <td>Body Slam</td>
+  <td>Hurricane</td>
+  <td>Poltergeist</td>
+  <td>Shadow Sneak</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Power Gem</td>
+  <td>Darkest Lariat</td>
+  <td>Earth Power</td>
+  <td>Earthquake</td>
+  <td>Knock Off</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Stealth Rock</td>
+  <td>Zen Headbutt</td>
+  <td>Agility</td>
+  <td>Fire Punch</td>
+  <td>Gunk Shot</td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<caption class="caption-content">Black Belt Atsushi</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/tauros-paldeablaze.png" alt="Tauros-Paldea-Blaze"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/scolipede.png" alt="Scolipede"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/quaquaval.png" alt="Quaquaval"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/staraptor.png" alt="Staraptor"></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Tauros</th>
+  <th>Scolipede</th>
+  <th>Quaquaval</th>
+  <th>Staraptor</th>
+  <th></th>
+  <th></th>
+</tr>
+<tr> <!-- Level -->
+  <td>92</td>
+  <td>92</td>
+  <td>91</td>
+  <td>92</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Item -->
+  <td>Assault Vest</td>
+  <td>Muscle Band</td>
+  <td>Payapa Berry</td>
+  <td>Fighting Gem</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Intimidate</td>
+  <td>Speed Boost</td>
+  <td>Moxie</td>
+  <td>Reckless</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Jolly</td>
+  <td>Adamant</td>
+  <td>Adamant</td>
+  <td>Jolly</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Raging Bull</td>
+  <td>X-Scissor</td>
+  <td>Aqua Step</td>
+  <td>Close Combat</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Reversal</td>
+  <td>Poison Jab</td>
+  <td>Brave Bird</td>
+  <td>Brave Bird</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Substitute</td>
+  <td>Aqua Tail</td>
+  <td>Ice Spinner</td>
+  <td>Double-Edge</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Close Combat</td>
+  <td>Earthquake</td>
+  <td>Low Kick</td>
+  <td>Roost</td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<caption class="caption-content">Psychic Cedric</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/espeon.png" alt="Espeon"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/drapion.png" alt="Drapion"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/fluttermane.png" alt="Flutter Mane"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/sceptile.png" alt="Sceptile"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/armarouge.png" alt="Armarouge"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/gallade-mega.png" alt="Gallade-Mega"></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Espeon</th>
+  <th>Drapion</th>
+  <th>Flutter Mane</th>
+  <th>Sceptile</th>
+  <th>Armarouge</th>
+  <th>Gallade-Mega</th>
+</tr>
+<tr> <!-- Level -->
+  <td>92</td>
+  <td>92</td>
+  <td>92</td>
+  <td>93</td>
+  <td>92</td>
+  <td>93</td>
+</tr>
+<tr> <!-- Item -->
+  <td>Terrain Extender</td>
+  <td>Scope Lens</td>
+  <td>Booster Energy</td>
+  <td>Psychic Seed</td>
+  <td>White Herb</td>
+  <td>Galladite</td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Psychic Surge</td>
+  <td>Sniper</td>
+  <td>Protosynthesis</td>
+  <td>Unburden</td>
+  <td>Weak Armor</td>
+  <td>Sharpness</td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Timid</td>
+  <td>Jolly</td>
+  <td>Modest</td>
+  <td>Timid</td>
+  <td>Timid</td>
+  <td>Jolly</td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Alluring Voice</td>
+  <td>Acupressure</td>
+  <td>Moonblast</td>
+  <td>Nature Power</td>
+  <td>Expanding Force</td>
+  <td>Bulk Up</td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Expanding Force</td>
+  <td>Leech Life</td>
+  <td>Hex</td>
+  <td>Dragon Pulse</td>
+  <td>Armor Cannon</td>
+  <td>Psycho Cut</td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Power Gem</td>
+  <td>Crunch</td>
+  <td>Psyshock</td>
+  <td>Energy Ball</td>
+  <td>Energy Ball</td>
+  <td>Sacred Sword</td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Reflect</td>
+  <td>Barb Barrage</td>
+  <td>Will-O-Wisp</td>
+  <td>Focus Blast</td>
+  <td>Dark Pulse</td>
+  <td>Mighty Cleave</td>
+</tr>
+</tbody>
+</table>
+
+
+<table class="content-table">
+<caption class="caption-content">Hex Maniac Drayano - Double Battle - Perma Psychic Terrain - Guards Chandelurite</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/indeedee-f.png" alt="Indeedee-F"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/whimsicott.png" alt="Whimsicott"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/raichu-alola.png" alt="Raichu-Alola"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/garchomp.png" alt="Garchomp"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/mismagius.png" alt="Mismagius"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/chandelure-mega.png" alt="Chandelure-Mega"></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Indeedee-F</th>
+  <th>Whimsicott</th>
+  <th>Raichu-Alola</th>
+  <th>Garchomp</th>
+  <th>Mismagius</th>
+  <th>Chandelure-Mega</th>
+</tr>
+<tr> <!-- Level -->
+  <td>95</td>
+  <td>95</td>
+  <td>94</td>
+  <td>95</td>
+  <td>95</td>
+  <td>97</td>
+</tr>
+<tr> <!-- Item -->
+  <td>Wise Glasses</td>
+  <td>Rocky Helmet</td>
+  <td>Life Orb</td>
+  <td>Expert Belt</td>
+  <td>Weakness Policy</td>
+  <td>Chandelurite</td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Psychic Surge</td>
+  <td>Prankster</td>
+  <td>Surge Surfer</td>
+  <td>Rough Skin</td>
+  <td>Shadow Shield</td>
+  <td>Shadow Tag</td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Bold</td>
+  <td>Modest</td>
+  <td>Timid</td>
+  <td>Jolly</td>
+  <td>Modest</td>
+  <td>Timid</td>
+</tr>
+<tr> <!-- Tera Type -->
+  <td>Psychic</td>
+  <td>Grass</td>
+  <td>Electric</td>
+  <td>Dragon</td>
+  <td>Ghost</td>
+  <td>Ghost</td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Expanding Force</td>
+  <td>Tailwind</td>
+  <td>Light Screen</td>
+  <td>High Horsepower</td>
+  <td>Moongeist Beam</td>
+  <td>Heat Wave</td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Hyper Voice</td>
+  <td>Moonblast</td>
+  <td>Zap Cannon</td>
+  <td>Poison Jab</td>
+  <td>Psychic Noise</td>
+  <td>Shadow Ball</td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Helping Hand</td>
+  <td>Energy Ball</td>
+  <td>Reflect</td>
+  <td>Dragon Claw</td>
+  <td>Mystical Fire</td>
+  <td>Energy Ball</td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Follow Me</td>
+  <td>Helping Hand</td>
+  <td>Psychic</td>
+  <td>Stone Edge</td>
+  <td>Will-O-Wisp</td>
+  <td>Flamethrower</td>
+</tr>
+</tbody>
+</table>
+
+
+<table class="content-table">
+<caption class="caption-content">Young Couple Dez &amp; Luke - Back to back with Zander</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/maushold-four.png" alt="Maushold-Four"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/farigiraf.png" alt="Farigiraf"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/golem-alola.png" alt="Golem-Alola"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/golduck.png" alt="Golduck"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/rillaboom.png" alt="Rillaboom"></td>
+  <td></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Maushold-Four</th>
+  <th>Farigiraf</th>
+  <th>Golem-Alola</th>
+  <th>Golduck</th>
+  <th>Rillaboom</th>
+  <th></th>
+</tr>
+<tr> <!-- Level -->
+  <td>93</td>
+  <td>92</td>
+  <td>94</td>
+  <td>93</td>
+  <td>94</td>
+  <td></td>
+</tr>
+<tr> <!-- Item -->
+  <td>King's Rock</td>
+  <td>Focus Sash</td>
+  <td>Quick Claw</td>
+  <td>Water Gem</td>
+  <td>Miracle Seed</td>
+  <td></td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Technician</td>
+  <td>Armor Tail</td>
+  <td>Magnet Pull</td>
+  <td>Telepathy</td>
+  <td>Punk Rock</td>
+  <td></td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Jolly</td>
+  <td>Timid</td>
+  <td>Adamant</td>
+  <td>Hasty</td>
+  <td>Jolly</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Population Bomb</td>
+  <td>Twin Beam</td>
+  <td>Explosion</td>
+  <td>Icy Wind</td>
+  <td>Fake Out</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Rock Blast</td>
+  <td>Hyper Voice</td>
+  <td></td>
+  <td>Hydro Pump</td>
+  <td>Wood Hammer</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Bullet Seed</td>
+  <td>Signal Beam</td>
+  <td></td>
+  <td>Zen Headbutt</td>
+  <td>Mega Punch</td>
+  <td></td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Barrage</td>
+  <td>Protect</td>
+  <td></td>
+  <td>Helping Hand</td>
+  <td>Knock Off</td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<caption class="caption-content">Black Belt Zander</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/trapinch.png" alt="Trapinch"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/salamence.png" alt="Salamence"></td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Trapinch</th>
+  <th>Salamence</th>
+  <th></th>
+  <th></th>
+  <th></th>
+  <th></th>
+</tr>
+<tr> <!-- Level -->
+  <td>100</td>
+  <td>93</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Item -->
+  <td>Quick Claw</td>
+  <td>White Herb</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Arena Trap</td>
+  <td>Arena Trap</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Adamant</td>
+  <td>Hasty</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>First Impression</td>
+  <td>Fire Blast</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Earthquake</td>
+  <td>Draco Meteor</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Rock Slide</td>
+  <td>Aeroblast</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Snap Trap</td>
+  <td>Stone Edge</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<caption class="caption-content">Tag Partner Steven - You can choose Steven's Pokemon by talking to him while he is following you. You can only pick 3.</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5-shiny/metagross-mega.png" alt=""></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5-shiny/starmie.png" alt=""></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5-shiny/armaldo.png" alt=""></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5-shiny/sableye.png" alt=""></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5-shiny/revavroom.png" alt=""></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5-shiny/skarmory.png" alt=""></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Metagross-Mega</th>
+  <th>Starmie</th>
+  <th>Armaldo</th>
+  <th>Sableye</th>
+  <th>Revavroom</th>
+  <th>Skarmory</th>
+</tr>
+<tr> <!-- Level -->
+  <td>95</td>
+  <td>95</td>
+  <td>95</td>
+  <td>95</td>
+  <td>95</td>
+  <td>96</td>
+</tr>
+<tr> <!-- Item -->
+  <td>Metagrossite</td>
+  <td>Power Herb</td>
+  <td>Life Orb</td>
+  <td>Zoom Lens</td>
+  <td>Rocky Helmet</td>
+  <td>Covert Cloak</td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Tough Claws</td>
+  <td>Illuminate</td>
+  <td>Battle Armor</td>
+  <td>Stall</td>
+  <td>Overcoat</td>
+  <td>Sturdy</td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Brave</td>
+  <td>Modest</td>
+  <td>Adamant</td>
+  <td>Brave</td>
+  <td>Adamant</td>
+  <td>Impish</td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Trick Room</td>
+  <td>Meteor Beam</td>
+  <td>First Impression</td>
+  <td>Fake Out</td>
+  <td>Mortal Spin</td>
+  <td>Body Press</td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Meteor Mash</td>
+  <td>Scald</td>
+  <td>Accelerock</td>
+  <td>Knock Off</td>
+  <td>Protect</td>
+  <td>Defog</td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Zen Headbutt</td>
+  <td>Thunderbolt</td>
+  <td>Aqua Jet</td>
+  <td>Snatch</td>
+  <td>Spin Out</td>
+  <td>Tailwind</td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Ice Punch</td>
+  <td>Spotlight</td>
+  <td>Helping Hand</td>
+  <td>Will-O-Wisp</td>
+  <td>Magical Torque</td>
+  <td>Stealth Rock</td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<caption class="caption-content">Team Galactic Grunt #1 - Double Battle</caption>
+<tbody>
+<tr> <!-- Images -->
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/porygonz.png" alt="Porygon-Z"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/annihilape.png" alt="Annihilape"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/tyranitar.png" alt="Tyranitar"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/magmortar.png" alt="Magmortar"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/miltank.png" alt="Miltank"></td>
+  <td><img src="https://play.pokemonshowdown.com/sprites/gen5/slowbro.png" alt="Slowbro"></td>
+</tr>
+<tr> <!-- Species -->
+  <th>Porygon-Z</th>
+  <th>Annihilape</th>
+  <th>Tyranitar</th>
+  <th>Magmortar</th>
+  <th>Miltank</th>
+  <th>Slowbro</th>
+</tr>
+<tr> <!-- Level -->
+  <td>95</td>
+  <td>95</td>
+  <td>96</td>
+  <td>95</td>
+  <td>96</td>
+  <td>96</td>
+</tr>
+<tr> <!-- Item -->
+  <td>Expert Belt</td>
+  <td>Iapapa Berry</td>
+  <td>Chople Berry</td>
+  <td>Rocky Helmet</td>
+  <td>Leftovers</td>
+  <td>Life Orb</td>
+</tr>
+<tr> <!-- Ability -->
+  <td>Adaptability</td>
+  <td>Defiant</td>
+  <td>Intimidate</td>
+  <td>Flame Body</td>
+  <td>Scrappy</td>
+  <td>Oblivious</td>
+</tr>
+<tr> <!-- Nature -->
+  <td>Modest</td>
+  <td>Adamant</td>
+  <td>Careful</td>
+  <td>Bold</td>
+  <td>Impish</td>
+  <td>Quiet</td>
+</tr>
+<tr> <!-- Move 1 -->
+  <td>Tri Attack</td>
+  <td>Role Play</td>
+  <td>Swords Dance</td>
+  <td>Follow Me</td>
+  <td>Milk Drink</td>
+  <td>Slack Off</td>
+</tr>
+<tr> <!-- Move 2 -->
+  <td>Dark Pulse</td>
+  <td>Close Combat</td>
+  <td>Rock Slide</td>
+  <td>Energy Ball</td>
+  <td>Body Slam</td>
+  <td>Scald</td>
+</tr>
+<tr> <!-- Move 3 -->
+  <td>Thunderbolt</td>
+  <td>Rage Fist</td>
+  <td>Knock Off</td>
+  <td>Flamethrower</td>
+  <td>Body Press</td>
+  <td>Psychic</td>
+</tr>
+<tr> <!-- Move 4 -->
+  <td>Psychic</td>
+  <td>Drain Punch</td>
+  <td>Iron Head</td>
+  <td>Scorching Sands</td>
+  <td>Curse</td>
+  <td>Foul Play</td>
+</tr>
+</tbody>
+</table>
+
+
+<script src="theme/split_item_sprites.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const select = document.getElementById('theme-select');
+  const root = document.documentElement;
+
+  if (!select) return;
+
+  // Sync dropdown with saved theme
+  const saved = localStorage.getItem('porydex-theme') || 'dark';
+  select.value = saved;
+
+  select.addEventListener('change', () => {
+    const theme = select.value;
+
+    root.classList.remove('dark-mode', 'theme-azure', 'theme-dex', 'theme-dark', 'theme-light');
+
+    if (theme === 'dark') {
+      root.classList.add('dark-mode');
+    } else if (theme === 'azure') {
+      root.classList.add('dark-mode', 'theme-azure');
+    } else if (theme === 'dex') {
+      root.classList.add('theme-dex');
+    }
+
+    localStorage.setItem('porydex-theme', theme);
+  });
+});
+</script>
+</html>
